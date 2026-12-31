@@ -1,0 +1,5 @@
+sample,count,unit,baseline,level,original_mb,compressed_mb,retained_percent,saved_percent,report_section
+Colour DICOM,732,frames,pixels,12,1000.0,89.1,8.91,91.09,3.2
+Sentinel-2 true colour,2,tiles,pixels,12,723.4,319.5,44.16,55.84,4
+JPEG,94,files,whole_file,12,245.0,194.4,79.36,20.64,6
+HDF5 and NetCDF4,22,files,whole_file,12,2086.5,1056.6,50.64,49.36,5.3

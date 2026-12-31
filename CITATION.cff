@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: Please cite these measurements with the test date and configuration from
+  the relevant report.
+title: ZPrism lossless image compression benchmarks
+type: dataset
+authors:
+- name: Zetako Compression Lab
+  website: https://zetako.ai/
+repository-code: https://github.com/Zetako-Compression-Lab/ZPrism-Lossless-Image-Compression
+url: https://zetako.ai/assets/zprism/zprism-benchmark-results-2026-12-21.pdf
+keywords:
+- image-compression
+- lossless-compression
+- compression-benchmark
+- medical-imaging
+- dicom
+- satellite-imagery
+- sentinel-2
+- scientific-data
+- jpeg
+- hdf5
+- netcdf
+date-released: '2026-12-21'
